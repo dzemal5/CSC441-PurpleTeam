@@ -1,0 +1,13 @@
+body {
+    background-color: #0c1020;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.song-card {
+    background-color: #24293d;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    padding: 16px;
+}
