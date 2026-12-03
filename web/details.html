@@ -1,5 +1,53 @@
-<h1>song details</h1>
+<!DOCTYPE html>
+<html lang="en">
 
-<div id="details">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-</div>
+    <title>Song Details</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/config.js"></script>
+    <script src="js/details.js" defer></script>
+</head>
+
+<body>
+
+    <header class="hero">
+
+        <img
+            src="assets/icons/details.webp"
+            alt="Details"
+            class="hero-icon">
+
+        <div>
+            <h1>Song Details</h1>
+            <p>Learn more about the selected song.</p>
+        </div>
+
+    </header>
+
+    <main>
+
+        <button
+            id="back-button"
+            type="button"
+            onclick="window.location.href='index.html'">
+
+            ← Back to Discover
+
+        </button>
+
+        <p id="details-status">
+            Loading song...
+        </p>
+
+        <div id="song-details"></div>
+
+    </main>
+
+</body>
+
+</html>
