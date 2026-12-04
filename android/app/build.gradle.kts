@@ -4,17 +4,17 @@ plugins {
 }
 
 android {
-    namespace = "edu.lemoyne.android"
+    namespace = "edu.lemoyne.orchestrate"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "edu.lemoyne.android"
+        applicationId = "edu.lemoyne.orchestrate"
         minSdk = 30
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -48,6 +48,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
     implementation(platform(libs.androidx.compose.bom))
+    implementation("androidx.compose.material:material-icons-core")
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
