@@ -4,24 +4,31 @@
 Purple Team
 
 ## 2. Team members:
-Jessee Jordan, Sean Simcox, Daltyn Landas
+Jesse Jordan, Sean Simcox, Daltyn Landas
 
 ## 3. Project selection:
 Music
 
 ## 4. Project description:
-Show currently popular songs, pull from spotify most played and display on main tab. It will most likely have music discovery by genre and recommendation. This is all speculation we will most liely add and remove features while building and brainstorming.
+Music Discovery is a cross-platform application consisting of an Android application, a website, and a shared Supabase database. Users can browse songs, search songs, and view detailed information about each song. Both the Android application and website use the same Supabase database and REST API.
 
-## 5. Two functional tabs:
-One tab highest rated discovery, another liked section tab where saved songs remain.
+## 5. Two functional views:
+- Discover View
+- Song Details View
 
 ## 6. Technology:
-The backend would have Spotify API saved inside the supabase along with any other assets we might need to use in the website or the mobile applicaiton. Frontends would call the backend to grab any resource it requires to be displayed on the front end. Both frontends will have a similar display, both will have two separate pages containing. Backend would pull from spotify most played and display on main tab. It will most likely have music discovery by genre and recommendation. This is still speculation we will most liely add and remove features while building and brainstorming.
+- Android Studio with Jetpack Compose
+- HTML, CSS, and JavaScript
+- Supabase Database
+- Supabase REST API
+- GitHub for source control and collaboration
+
+Both the Android application and website retrieve song records from the same Supabase database through REST API requests. The Discover view displays song records, while the Details view displays information for a selected song.
 
 ## 7. Responsibilities:
 - Daltyn - Android
-- Sean - Backend
-- Jessee - Website
+- Sean - Website
+- Jesse - Supabase / Backend
 
 ## 8. Initial backlog:
 - Get an initial strucutre of the website, draw out some dependencies and overall structure
@@ -31,12 +38,12 @@ The backend would have Spotify API saved inside the supabase along with any othe
 - come together and look over other's work
 - revise and edit what is good and bad and recurr the tasks
 
-## 9. Additional backlog items
-1. Create main database schema and 10 records in SQL (Supabase) -Jesse
-2. Add RLS/read policy and test API requests (Supabase) -Jesse
+## 9. Additional backlog items:
+1. Create main database schema and 10 records in SQL (Supabase) - Jesse
+2. Add RLS/read policy and test API requests (Supabase) - Jesse
     2a. Start JS framework in VS
     2b. Start JS framework in AS
-3. Android List view using API GET (Android)
-4. Android Details view with separate GET by ID or with the first one (Android)
-5. Website List view using fetch() (Web)
-6. Website Details view with separate fetch() by ID (Web)
+3. Android List view using API GET (Android) - Daltyn
+4. Android Details view with separate GET by ID or with the first one (Android) - Daltyn
+5. Website List view using fetch() (Web) - Sean
+6. Website Details view with separate fetch() by ID (Web) - Sean
