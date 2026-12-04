@@ -1,29 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>Music Discovery</title>
-    
-    <link rel="stylesheet"
-href="css/styles.css">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+
+    <script src="js/config.js"></script>
+    <script src="js/discover.js" defer></script>
 </head>
 
 <body>
 
-<h1>Music Discovery</h1>
+    <header class="hero">
 
-<h2>Top Rated</h2>
+        <img
+            src="assets/icons/icon.webp"
+            alt="Music Discovery Logo"
+            class="hero-icon">
 
-<div class="song-card">
-    <h3>Sample 1</h3>
-    <p>Artist A -pop - 120 BPM</p>
-    <span>Rating: 4.5</span>
-</div>
+        <div>
+            <h1>Music Discovery</h1>
 
-<div class="song-card">
-    <h3>Sample 2</h3>
-    <p>Artist B - Rock - 140 BPM</p>
-    <span>Rating: 4.0</span>
-</div>
+            <p>
+                Discover popular songs from our collection.
+            </p>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section>
+
+            <div class="section-title">
+
+                <img
+                    src="assets/icons/discover.webp"
+                    alt="Discover"
+                    class="section-icon">
+
+                <h2>Discover</h2>
+
+            </div>
+
+            <input
+                id="song-search"
+                type="text"
+                placeholder="Search songs, artists, or categories...">
+
+            <p id="songs-status">
+                Loading songs...
+            </p>
+
+            <p id="songs-count"></p>
+
+            <div id="songs-grid"></div>
+
+            <button
+                id="songs-refresh"
+                type="button">
+
+                Refresh Songs
+
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Purple Team Music Discovery
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
